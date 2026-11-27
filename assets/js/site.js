@@ -42,7 +42,7 @@
     <form id="dform">
       <label>Your name<input name="name" required></label>
       <label>Organisation<input name="org"></label>
-      <label>Phone / WhatsApp<input name="phone" required inputmode="tel" pattern="[0-9+ ]{7,20}" title="Digits only, e.g. +975 1791 4131"></label>
+      <label>Phone / WhatsApp<input name="phone" required inputmode="tel" pattern="[0-9+ ]{7,20}" title="Digits only, e.g. +975 7797 9182"></label>
       <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
       <label>Email<input name="email" type="email"></label>
       <label>Site location<input name="site" placeholder="e.g. Pasakha, Gelephu, Dagachhu"></label>
