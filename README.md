@@ -37,4 +37,4 @@ GitHub Pages publishes the root of the `main` branch. Keep internal links relati
 
 ## Contact
 
-Arun Sanyasi, Founder & Chief Executive Officer. [Email](mailto:sanyasiarun220@gmail.com) · [+975 1791 4131](tel:+97517914131) · [Project enquiries](https://druk-logix.github.io/druklogic/#contact)
+Arun Sanyasi, Founder & Chief Executive Officer. [Email](mailto:druklogics@gmail.com) · [+975 7797 9182](tel:+97577979182) · [Project enquiries](https://druk-logix.github.io/druklogic/#contact)
